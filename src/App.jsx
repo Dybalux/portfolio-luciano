@@ -199,7 +199,7 @@ function App() {
       </main>
 
       <footer className="text-center text-sm mt-20 pt-8" style={{ color: 'var(--claude-text-secondary)', borderTop: '1px solid var(--claude-border)' }}>
-        <p>© {new Date().getFullYear()} Luciano Lagoria Villagrán. Desarrollado con Bun, React & Vite.</p>
+        <p>© {new Date().getFullYear()} Luciano Emanuel Lagoria Villagrán. Desarrollado con Bun, React & Vite.</p>
       </footer>
     </div>
   );

@@ -10,7 +10,7 @@ export const PROFILE = {
         github: "https://github.com/Dybalux",
         linkedin: "www.linkedin.com/in/luciano-lagoria",
     },
-    summary: "Estudiante avanzado de Ingeniería en Sistemas (UTN). Experiencia construyendo aplicaciones completas con React en frontend y FastAPI/Supabase en backend. Enfoque en buenas prácticas, despliegue en nube (Railway/Vercel) y bases de datos NoSQL.",
+    summary: "Estudiante avanzado de Ingeniería en Sistemas (UTN). Experiencia construyendo aplicaciones completas con React en frontend y FastAPI/Supabase en backend. Enfoque en buenas prácticas, despliegue en nube (Railway/Vercel) y bases de datos (SQL/NoSQL).",
 };
 
 export const SKILLS = [
