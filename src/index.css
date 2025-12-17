@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+    :root {
+        /* Claude Color Palette */
+        --claude-bg: #0f0e0b;
+        --claude-surface: #1a1815;
+        --claude-surface-hover: #252320;
+        --claude-border: #2d2a26;
+        --claude-text: #e8e3d8;
+        --claude-text-secondary: #b5aea0;
+        --claude-accent: #d97757;
+        --claude-accent-hover: #e88b6f;
+        --claude-accent-light: #f4d4c8;
+    }
+
+    body {
+        background-color: var(--claude-bg);
+        color: var(--claude-text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.6;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
