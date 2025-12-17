@@ -1,6 +1,8 @@
-# 💼 Portfolio - Luciano Lagoria Villagrán
+# 💼 Portfolio - Luciano EmanuelLagoria Villagrán
 
 Portfolio personal desarrollado con React, Vite y Tailwind CSS, presentando mis proyectos y experiencia como Desarrollador Fullstack.
+
+🌐 **[Ver Portfolio en Vivo](https://portfolio-luciano-3b1p9hijl-dybaluxs-projects.vercel.app/)**
 
 ![Portfolio Preview](https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -134,7 +136,7 @@ Este proyecto está bajo la Licencia MIT - consulta el archivo LICENSE para más
 
 ## 👤 Autor
 
-**Luciano Lagoria Villagrán**
+**Luciano EmanuelLagoria Villagrán**
 
 - GitHub: [@Dybalux](https://github.com/Dybalux)
 - LinkedIn: [luciano-lagoria](https://www.linkedin.com/in/luciano-lagoria)
